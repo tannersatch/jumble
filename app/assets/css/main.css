@@ -1,18 +1,16 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
-@theme static {
-  --font-sans: 'Public Sans', sans-serif;
+@theme {
+  /* Define your brand colors */
+  --color-jumble-orange: #FF6B35;
+  --color-jumble-purple: #8E44AD;
+  --color-jumble-midnight: #1A1B4B;
 
-  --color-green-50: #EFFDF5;
-  --color-green-100: #D9FBE8;
-  --color-green-200: #B3F5D1;
-  --color-green-300: #75EDAE;
-  --color-green-400: #00DC82;
-  --color-green-500: #00C16A;
-  --color-green-600: #00A155;
-  --color-green-700: #007F45;
-  --color-green-800: #016538;
-  --color-green-900: #0A5331;
-  --color-green-950: #052E16;
+  /* Map the 'primary' semantic color to your brand hex */
+  --ui-primary: var(--color-jumble-orange);
+  --ui-secondary: var(--color-jumble-purple);
+
+  /* You can also define the neutral/gray base here */
+  --ui-bg: var(--color-jumble-midnight);
 }
